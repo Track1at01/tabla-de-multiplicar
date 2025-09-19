@@ -1,0 +1,55 @@
+body{
+    height: 100vh;
+    background-color: rgb(84, 99, 111);
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+p{
+    color: cadetblue;
+    
+    font-weight: bold;
+    transition: 0.5s;
+
+}
+
+
+/* p:hover{
+    background-color: rgb(255, 76, 76);
+    color: rgb(0, 0, 0);
+    } */
+    
+    table{
+        border: solid 1px #000000;
+        width: 70%;
+        height: 70%;
+        border-collapse: collapse;
+        
+    }
+    
+    
+    td{
+        
+        font-size: 30px;
+        text-align: center;
+        font-weight: bold;
+        transition: 0.5s;
+        background-color: rgb(255, 255, 255);
+    }
+    
+    
+
+td:hover{
+    background-color: #d478ff;
+    
+}
+
+.principal2{
+    background-color: #dbd1ff;
+   border: solid 1px #000000;
+}
+.principal{
+    background-color: #cacaca;
+    
+}
